@@ -757,3 +757,5 @@ impl BatchReader for MockBatchReader {
         unimplemented!()
     }
 }
+
+mod tla_trace_scenario;

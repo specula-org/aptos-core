@@ -99,3 +99,6 @@ macro_rules! monitor {
         $fn
     }};
 }
+
+#[cfg(test)]
+pub mod tla_trace;
